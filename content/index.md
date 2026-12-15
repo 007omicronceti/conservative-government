@@ -54,3 +54,5 @@ Formed on **November 20, 2026** following the October 24 snap election (63-seat 
 - [[research/bc_conservative_gov/06_Housing_LocalGov_and_AG_Mandates|06. Housing/Local Gov (Ounsted) & Attorney General (Elliott) Mandate Letters]]
 - [[research/bc_conservative_gov/07_Remaining_Cabinet_and_Ministers_of_State_Bios|07. Complete Cabinet & Ministers of State Biographies (Part 2)]]
 - [[research/bc_conservative_gov/08_Elections_BC_and_Lobbyists_Registry_Audit_Trail|08. Elections BC & BC Lobbyists Registry Audit Trail (Dec 2026 - Jan 2027)]]
+- [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|09. Finance (Milobar), Energy/Mines (Neufeld) & Water/Land (Wilson) Mandate Letters]]
+- [[research/bc_conservative_gov/10_Official_Primary_PDFs_Index|10. Official Primary BC Government PDFs Index (All 10 Archived PDFs)]]
