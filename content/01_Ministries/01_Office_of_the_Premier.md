@@ -25,3 +25,7 @@ Central executive hub of the B.C. provincial government. Oversees Cabinet operat
 ## Primary Sources
 - [Office of the Premier — Province of British Columbia](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/office-of-the-premier)
 - [Deputy Ministers' Council of British Columbia — Gov.bc.ca](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/cabinet/deputy-ministers)
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/11_Lorne_Doerkson_Verbatim_Statements_and_Videos|Doerkson Verbatim & Video Ledger]] • [[05_Primary_Sources/News_Releases/News_Releases_Index|Official News Releases]]

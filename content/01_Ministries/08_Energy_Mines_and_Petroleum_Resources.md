@@ -33,3 +33,7 @@ Premier [[02_Cabinet/Lorne_Doerkson]] consolidated energy, mining, and petroleum
 ## Verified Sources
 - [BC Gov News — New cabinet sworn in (Nov 20, 2026)](https://news.gov.bc.ca/releases/2026PREM0069-001142)
 - [Province of B.C. — Deputy Ministers' Council (Nov 20, 2026)](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/cabinet/deputy-ministers)
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|Energy/Mines Mandate & Dec 11 Royalty Update]]

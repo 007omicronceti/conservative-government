@@ -10,3 +10,7 @@ tags: [ministry]
 
 ## Cariboo Touchpoints
 * Crown land, water licences, and wildlife.
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|120-Day Permitting & FrontCounter BC Mandate]]

@@ -10,3 +10,7 @@ tags: [ministry]
 
 ## Cariboo Touchpoints
 * CRD, 100 Mile House, and Williams Lake grants.
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/06_Housing_LocalGov_and_AG_Mandates|Housing & Local Gov Mandate Dossier]]

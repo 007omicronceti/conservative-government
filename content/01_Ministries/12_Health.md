@@ -24,3 +24,7 @@ Administers B.C.'s provincial health care system, regional health authorities, M
 ## Primary Sources
 - [Lorne Doerkson becomes B.C.'s 38th premier, cabinet positions announced — Global News (2026-11-20)](https://globalnews.ca/news/12159369/lorne-doerkson-swearing-in/)
 - Uploaded Appointment Roster (`10489.png`)
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/04_Health_Mandate_and_100_Mile_Hospital_Tracker|Health Mandate & 100 Mile Hospital ER Tracker]]

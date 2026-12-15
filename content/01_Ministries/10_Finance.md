@@ -29,3 +29,7 @@ tags: [ministry, finance, budget, treasury-board]
 ## Verified Sources
 - [BC Gov News — New cabinet sworn in (Nov 20, 2026)](https://news.gov.bc.ca/releases/2026PREM0069-001142)
 - [Province of B.C. — Deputy Ministers' Council (Nov 20, 2026)](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/cabinet/deputy-ministers)
+
+
+## December 15, 2026 Cross-Links
+- [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|Finance Mandate ($32k BPA)]] • [[05_Primary_Sources/News_Releases/2026PREM0039-001156|Fiscal Review Panel Release]]
