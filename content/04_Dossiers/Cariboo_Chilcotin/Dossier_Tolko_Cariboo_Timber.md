@@ -45,3 +45,8 @@ tags:
 - **OIC Governance & COI Watch:** [[05_Primary_Sources/OIC/OIC_0427_2026|OIC 427/2026]] formally appoints former Tolko VP/lobbyist [[03_Deputy_Ministers/Janis_Simpkins]] as Deputy Minister of Forests. Under [[05_Primary_Sources/OIC/OIC_0422_2026|OIC 422/2026]], Gavin Dew (1st Acting) and Donegal Wilson (2nd Acting) hold statutory conflict-of-interest substitution authority for Minister [[02_Cabinet/Kiel_Giddens]].
 - **Treasury Board & ELUC Leverage:** Minister [[02_Cabinet/Kiel_Giddens]] serves simultaneously as **Vice Chair of Treasury Board** ([[05_Primary_Sources/OIC/OIC_0424_2026|OIC 424/2026]]) and member of **ELUC** ([[05_Primary_Sources/OIC/OIC_0423_2026|OIC 423/2026]]).
 <!-- CARIBOO_CROSSWIRE_END -->
+
+## December 15, 2026 Update
+- **Quesnel River Pulp (Millar Western):** Indefinitely curtailed Nov 9 (~90 workers); Doerkson pledged restart talks with company & City of Quesnel.
+- **Forests Mandate (Kiel Giddens):** Directs 45M m3/yr AAC floor, $400M water bombers + $100M wildfire tech, and 2-for-1 red-tape cuts.
+- **Links:** [[research/bc_conservative_gov/01_Forestry_Policy_Matrix_and_Mandate|Cariboo Forestry Matrix & Giddens Mandate]]

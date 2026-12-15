@@ -19,3 +19,8 @@ status: Active Crisis Telemetry
 - **Nov 24 Mandate Letters:** [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 - **OIC Transition Authorities:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Transition OICs (0418–0438)]] | [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]]
 <!-- CARIBOO_CROSSWIRE_END -->
+
+## December 15, 2026 Update
+- **2026 Closure Count:** 100 Mile District General Hospital reached **41 ER closures** (up from 27 in 2025).
+- **Year-End Visit Pending:** Health Minister Ryan Peterson & Premier Lorne Doerkson pledged to visit 100 Mile House hospital before Dec 31, 2026; backed by $50M Rural Health Emergency Fund & 100-day Patients First Review.
+- **Links:** [[research/bc_conservative_gov/04_Health_Mandate_and_100_Mile_Hospital_Tracker|Health Mandate & 100 Mile Visit Tracker]]

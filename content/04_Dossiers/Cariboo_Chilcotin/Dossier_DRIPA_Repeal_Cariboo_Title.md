@@ -45,3 +45,8 @@ tags:
 - **OIC Restructurings:** [[05_Primary_Sources/OIC/OIC_0428_2026|OIC 428/2026]] rescinded Denise Devenny as ADM of the **Declaration Act Secretariat** in MIRR; [[05_Primary_Sources/OIC/OIC_0425_2026|OIC 425/2026]] established the **Committee on Indigenous Partnerships**.
 - **Statutory & Treasury Control:** [[02_Cabinet/Donegal_Wilson]] chairs **ELUC** ([[05_Primary_Sources/OIC/OIC_0423_2026|OIC 423/2026]]); [[02_Cabinet/Scott_McInnis]] (MIRR) sits on **Treasury Board** ([[05_Primary_Sources/OIC/OIC_0424_2026|OIC 424/2026]]); [[03_Deputy_Ministers/Geoff_Cowper]] (Deputy AG) and [[03_Deputy_Ministers/Alex_MacLennan]] (DM MIRR) appointed via [[05_Primary_Sources/OIC/OIC_0427_2026|OIC 427/2026]].
 <!-- CARIBOO_CROSSWIRE_END -->
+
+## December 15, 2026 Update
+- **AG Mandate (Caroline Elliott):** Directs introduction of the **Property Rights Defence Act**, repeal of prior Crown litigation directives, and DRIPA repeal alongside Indigenous Relations Minister Scott McInnis.
+- **Litigation:** Province advancing *Gitxaala v. B.C.* appeal to the Supreme Court of Canada (Dec 2).
+- **Links:** [[research/bc_conservative_gov/06_Housing_LocalGov_and_AG_Mandates|AG & Housing Mandate Dossier]]

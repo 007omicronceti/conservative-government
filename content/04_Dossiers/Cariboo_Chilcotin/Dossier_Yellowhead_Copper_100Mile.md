@@ -56,3 +56,7 @@ tags:
 - **Cabinet Working Group:** Routed through the **Working Group on Major Projects and Investment** ([[05_Primary_Sources/OIC/OIC_0425_2026|OIC 425/2026]]).
 - **Deputy Ministers:** [[03_Deputy_Ministers/Nate_Amann-Blake]] (EMPR), [[03_Deputy_Ministers/Janis_Simpkins]] (Forests), and [[03_Deputy_Ministers/Lori_Halls]] (Chief EAO) appointed via [[05_Primary_Sources/OIC/OIC_0427_2026|OIC 427/2026]].
 <!-- CARIBOO_CROSSWIRE_END -->
+
+## December 15, 2026 Update
+- **Permitting Overhaul:** Water/Land Minister Donegal Wilson mandated to pass a **120-Day Permitting Act** for major projects >$250M and overhaul FrontCounter BC; Energy/Mines Minister Larry Neufeld mandated to clear BC Hydro industrial grid-connection backlogs and make B.C. the fastest mining permitting jurisdiction in North America.
+- **Links:** [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|Fiscal, Energy/Mines & Water Mandates]]
