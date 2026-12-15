@@ -8,7 +8,7 @@ date: 2026-12-15
 Independent primary-source archive tracking **Premier Lorne Doerkson's** B.C. Conservative government (sworn in Nov 20, 2026), all **24 Ministerial Mandate Letters**, OICs, PDS disclosures, lobbying records, and **Cariboo-Chilcotin** impacts.
 
 > [!info] Archive Snapshot (Updated December 15, 2026)
-> **27 Primary BC Government PDFs** • **25 Cabinet Profiles with Portraits** • **12 Research Dossiers**
+> **76 OICs • 27 Primary PDFs** • **48 Official Portraits** • **23 News Releases • 12 Dossiers**
 
 ## Major Changes Since Taking Office (Nov 20 – Dec 15, 2026)
 
