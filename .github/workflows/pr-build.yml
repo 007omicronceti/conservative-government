@@ -3,7 +3,7 @@ name: PR build check
 on:
   pull_request:
     branches:
-      - main
+      - v5
 
 permissions:
   contents: read
@@ -24,5 +24,7 @@ jobs:
           node-version: 22
       - name: Install Dependencies
         run: npm ci
+      - name: Install Quartz plugins
+        run: npx quartz plugin install --from-config
       - name: Build Quartz
         run: npx quartz build
