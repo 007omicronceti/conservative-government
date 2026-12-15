@@ -42,3 +42,12 @@ Formed on **November 20, 2026** following the October 24 snap election (63-seat 
 * [[04_Dossiers/Cariboo_Chilcotin/Dossier_Highway97_Cariboo_Connector|Infrastructure: Highway 97 Cariboo Connector & Corridors]]
 * [[04_Dossiers/Cariboo_Chilcotin/Dossier_Wildfire_Chilcotin_Recovery|Emergency & Ag: Wildfire Mitigation & Chilcotin Landslide Recovery]]
 * [[04_Dossiers/Lobbying_ORL/External_Appointees_Lobbying_Sweep|Oversight: External Appointees ORL Lobbying Sweep]]
+
+---
+
+## December 2026 Major Update: B.C. Conservative Government Dossiers
+- [[research/bc_conservative_gov/01_Forestry_Policy_Matrix_and_Mandate|01. Cariboo-Chilcotin Forestry Briefing, Policy Matrix & Forests Mandate Letter]]
+- [[research/bc_conservative_gov/02_Doerkson_Cabinet_Appointments_and_Changes_Dec2026|02. Doerkson Government: Full Cabinet, Appointments & Changes Log]]
+- [[research/bc_conservative_gov/03_Premier_Travels_PM_Meetings_and_Official_Docs_Dec2026|03. Premier Travels, PM Mark Carney Meetings & Official Releases]]
+- [[research/bc_conservative_gov/04_Health_Mandate_and_100_Mile_Hospital_Tracker|04. Health Mandate Letter (Ryan Peterson) & 100 Mile Hospital Visit Tracker]]
+- [[research/bc_conservative_gov/05_Northern_Interior_Cabinet_and_Senior_Staff_Bios|05. Northern/Interior Cabinet Bloc & Premier's Office Senior Staff Biographies]]
