@@ -16,6 +16,7 @@ tags:
   - interior-bc
 ---
 
+![[Donegal_Wilson.jpg|220]]
 # Donegal Wilson
 
 ## Role & Political Profile

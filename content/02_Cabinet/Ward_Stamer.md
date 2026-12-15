@@ -16,6 +16,7 @@ tags:
   - interior-bc
 ---
 
+![[Ward_Stamer.jpg|220]]
 # Ward Stamer
 
 ## Role & Political Profile

@@ -17,6 +17,7 @@ tags:
   - housing
 ---
 
+![[Zeeshan_Wahla.jpg|220]]
 # Zeeshan Wahla
 
 ## Role & Political Profile

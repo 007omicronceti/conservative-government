@@ -17,6 +17,7 @@ tags:
   - infrastructure
 ---
 
+![[Trevor_Halford.jpg|220]]
 # Trevor Halford
 
 ## Role & Political Profile

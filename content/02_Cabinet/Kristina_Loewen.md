@@ -16,6 +16,7 @@ tags:
   - mcfd
 ---
 
+![[Kristina_Loewen.jpg|220]]
 # Kristina Loewen
 
 ## Role & Political Profile

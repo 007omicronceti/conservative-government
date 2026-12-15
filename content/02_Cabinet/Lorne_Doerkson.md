@@ -5,6 +5,7 @@ date: 2026-11-20
 tags: [premier, cabinet, cariboo-chilcotin, black-press, investors-group, dripa]
 ---
 
+![[Lorne_Doerkson.jpg|220]]
 # Lorne Doerkson
 **38th Premier of British Columbia | MLA for Cariboo-Chilcotin**
 

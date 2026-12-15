@@ -17,6 +17,7 @@ tags:
   - technology
 ---
 
+![[Bruce_Banman.jpg|220]]
 # Bruce Banman
 
 ## Role & Political Profile

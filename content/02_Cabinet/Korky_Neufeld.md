@@ -17,6 +17,7 @@ tags:
   - labour
 ---
 
+![[Korky_Neufeld.jpg|220]]
 # Korky Neufeld
 
 ## Role & Political Profile

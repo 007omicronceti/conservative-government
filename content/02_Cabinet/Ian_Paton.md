@@ -15,6 +15,7 @@ tags:
   - agriculture
 ---
 
+![[Ian_Paton.jpg|220]]
 # Ian Paton
 
 ## Role & Political Profile

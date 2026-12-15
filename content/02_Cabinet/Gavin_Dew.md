@@ -20,6 +20,7 @@ tags:
   - tourism
 ---
 
+![[Gavin_Dew.jpg|220]]
 # Gavin Dew
 
 ## Role & Political Profile

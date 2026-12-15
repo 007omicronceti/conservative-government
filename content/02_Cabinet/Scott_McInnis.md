@@ -16,6 +16,7 @@ tags:
   - interior-bc
 ---
 
+![[Scott_McInnis.jpg|220]]
 # Scott McInnis
 
 ## Role & Political Profile

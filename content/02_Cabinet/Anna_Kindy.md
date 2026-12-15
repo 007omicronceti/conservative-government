@@ -17,6 +17,7 @@ tags:
   - rural-development
 ---
 
+![[Anna_Kindy.jpg|220]]
 # Anna Kindy
 
 ## Role & Political Profile

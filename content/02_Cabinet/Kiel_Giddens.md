@@ -16,6 +16,7 @@ tags:
   - interior-bc
 ---
 
+![[Kiel_Giddens.jpg|220]]
 # Kiel Giddens
 
 ## Role & Political Profile

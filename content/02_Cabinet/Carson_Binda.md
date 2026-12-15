@@ -17,6 +17,7 @@ tags:
   - red-tape-reduction
 ---
 
+![[Carson_Binda.jpg|220]]
 # Carson Binda
 
 ## Role & Political Profile

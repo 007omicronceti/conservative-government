@@ -17,6 +17,7 @@ tags:
   - labour
 ---
 
+![[Harman_Bhangu.jpg|220]]
 # Harman Bhangu
 
 ## Role & Political Profile

@@ -15,6 +15,7 @@ tags:
   - attorney-general
 ---
 
+![[Caroline_Elliott.jpg|220]]
 # Caroline Elliott
 
 ## Role & Political Profile

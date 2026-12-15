@@ -15,6 +15,7 @@ tags:
   - education
 ---
 
+![[Lynne_Block.jpg|220]]
 # Lynne Block
 
 ## Role & Political Profile

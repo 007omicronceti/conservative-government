@@ -17,6 +17,7 @@ tags:
   - mining
 ---
 
+![[Larry_Neufeld.jpg|220]]
 # Larry Neufeld
 
 ## Role & Political Profile

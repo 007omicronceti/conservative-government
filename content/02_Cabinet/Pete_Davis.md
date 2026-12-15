@@ -17,6 +17,7 @@ tags:
   - mining
 ---
 
+![[Pete_Davis.jpg|220]]
 # Pete Davis
 
 ## Role & Political Profile

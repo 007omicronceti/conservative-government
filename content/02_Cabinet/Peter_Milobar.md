@@ -13,6 +13,7 @@ tags:
   - interior
 ---
 
+![[Peter_Milobar.jpg|220]]
 # Peter Milobar — Minister of Finance
 
 **Peter Milobar** is the MLA for **Kamloops Centre** and was sworn in as British Columbia's **Minister of Finance** on November 20, 2026, in Premier [[02_Cabinet/Lorne_Doerkson]]'s first cabinet.

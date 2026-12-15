@@ -16,6 +16,7 @@ tags:
   - health
 ---
 
+![[Ryan_Peterson.jpg|220]]
 # Ryan Peterson
 
 ## Role & Political Profile

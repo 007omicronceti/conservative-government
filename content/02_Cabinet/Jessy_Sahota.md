@@ -18,6 +18,7 @@ tags:
   - public-safety
 ---
 
+![[Jessy_Sahota.jpg|220]]
 # Jessy Sahota
 
 ## Role & Political Profile

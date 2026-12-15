@@ -5,6 +5,7 @@ date: 2026-11-20
 tags: [cabinet, deputy-premier, social-development, skeena, kitimat]
 ---
 
+![[Claire_Rattee.jpg|220]]
 # Claire Rattée
 **17th Deputy Premier of British Columbia | Minister of Social Development | MLA for Skeena**
 

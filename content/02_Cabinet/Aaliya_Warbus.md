@@ -15,6 +15,7 @@ tags:
   - environment
 ---
 
+![[Aaliya_Warbus.jpg|220]]
 # Áʼa꞉líya Warbus
 
 ## Role & Political Profile
