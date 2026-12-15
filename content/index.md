@@ -51,3 +51,6 @@ Formed on **November 20, 2026** following the October 24 snap election (63-seat 
 - [[research/bc_conservative_gov/03_Premier_Travels_PM_Meetings_and_Official_Docs_Dec2026|03. Premier Travels, PM Mark Carney Meetings & Official Releases]]
 - [[research/bc_conservative_gov/04_Health_Mandate_and_100_Mile_Hospital_Tracker|04. Health Mandate Letter (Ryan Peterson) & 100 Mile Hospital Visit Tracker]]
 - [[research/bc_conservative_gov/05_Northern_Interior_Cabinet_and_Senior_Staff_Bios|05. Northern/Interior Cabinet Bloc & Premier's Office Senior Staff Biographies]]
+- [[research/bc_conservative_gov/06_Housing_LocalGov_and_AG_Mandates|06. Housing/Local Gov (Ounsted) & Attorney General (Elliott) Mandate Letters]]
+- [[research/bc_conservative_gov/07_Remaining_Cabinet_and_Ministers_of_State_Bios|07. Complete Cabinet & Ministers of State Biographies (Part 2)]]
+- [[research/bc_conservative_gov/08_Elections_BC_and_Lobbyists_Registry_Audit_Trail|08. Elections BC & BC Lobbyists Registry Audit Trail (Dec 2026 - Jan 2027)]]
