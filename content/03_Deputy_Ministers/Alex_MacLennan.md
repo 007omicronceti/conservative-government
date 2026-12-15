@@ -12,6 +12,7 @@ tags:
   - title
 ---
 
+![[DM_Alex_MacLennan.jpg|200]]
 # Alex MacLennan — Deputy Minister, Indigenous Relations and Reconciliation
 
 **Alex MacLennan** serves on British Columbia's Deputy Ministers' Council as Deputy Minister for the [[01_Ministries/13_Indigenous_Relations_and_Reconciliation]], continuing in senior leadership following Premier [[02_Cabinet/Lorne_Doerkson]]'s November 20, 2026 cabinet transition.

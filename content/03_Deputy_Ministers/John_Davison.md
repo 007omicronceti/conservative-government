@@ -8,6 +8,7 @@ effective_date: 2026-11-20
 tags: [deputy-minister, finance, psec, labour, bargaining]
 ---
 
+![[DM_John_Davison.jpg|200]]
 # John Davison — President & CEO, PSEC Secretariat
 
 **John Davison** is **President and Chief Executive Officer of the Public Sector Employers' Council Secretariat (PSEC)** under the [[01_Ministries/10_Finance]], retained on the Deputy Ministers' Council as of November 20, 2026.

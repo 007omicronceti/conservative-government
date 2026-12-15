@@ -16,6 +16,7 @@ tags:
   - retained-incumbent
 ---
 
+![[DM_Tara_Richards.jpg|200]]
 # Tara Richards
 
 ## Current Role

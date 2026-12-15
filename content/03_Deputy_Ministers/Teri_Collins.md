@@ -17,6 +17,7 @@ tags:
   - lateral-move
 ---
 
+![[DM_Teri_Collins.jpg|200]]
 # Teri Collins
 
 ## Current Role

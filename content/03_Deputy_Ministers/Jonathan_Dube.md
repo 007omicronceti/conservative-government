@@ -10,6 +10,7 @@ tags:
   - treasury-board
 ---
 
+![[DM_Jonathan_Dube.jpg|200]]
 # Jonathan Dubé — Deputy Minister
 
 **Jonathan Dubé** is a senior British Columbia Deputy Minister listed on the Deputy Ministers' Council as of November 20, 2026.

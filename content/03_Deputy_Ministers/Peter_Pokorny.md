@@ -16,6 +16,7 @@ tags:
   - lateral-move
 ---
 
+![[DM_Peter_Pokorny.jpg|200]]
 # Peter Pokorny
 
 ## Current Role

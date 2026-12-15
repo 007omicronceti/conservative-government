@@ -12,6 +12,7 @@ tags:
   - post-secondary
 ---
 
+![[DM_Trevor_Hughes.jpg|200]]
 # Trevor Hughes — Deputy Minister
 
 **Trevor Hughes** is a senior British Columbia Deputy Minister listed on the Deputy Ministers' Council as of November 20, 2026.

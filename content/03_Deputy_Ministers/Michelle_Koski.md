@@ -13,6 +13,7 @@ tags:
   - retained-incumbent
 ---
 
+![[DM_Michelle_Koski.jpg|200]]
 # Michelle Koski
 
 ## Current Role

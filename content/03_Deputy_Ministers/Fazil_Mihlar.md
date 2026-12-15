@@ -8,6 +8,7 @@ effective_date: 2026-11-20
 tags: [deputy-minister, economic-development, tourism]
 ---
 
+![[DM_Fazil_Mihlar.jpg|200]]
 # Fazil Mihlar — Deputy Minister, Economic Development and Tourism
 
 **Fazil Mihlar** was appointed **Deputy Minister, Ministry of Economic Development and Tourism** effective November 20, 2026, on British Columbia's Deputy Ministers' Council.

@@ -12,6 +12,7 @@ tags:
   - retained-incumbent
 ---
 
+![[DM_Tom_McCarthy.jpg|200]]
 # Tom McCarthy
 
 ## Current Role

@@ -13,6 +13,7 @@ tags:
   - lateral-move
 ---
 
+![[DM_Silas_Brownsey.jpg|200]]
 # Silas Brownsey
 
 ## Current Role

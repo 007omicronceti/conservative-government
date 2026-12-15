@@ -237,3 +237,8 @@ Filed with the Clerk of the Legislative Assembly this 26th day of May, 2026.
 - **Senior Staff / Deputy:** See [[05_Primary_Sources/OIC/OIC_0431_2026|OIC 431/2026]] & [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]]
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 4 (`2026ECON0068-001167` & `001165`):** Signed Committee on Internal Trade interprovincial barrier-reduction deal; issued Nov 2026 Labour Force Survey statement.
+- **Dec 3 (`2026ECON0039-001160`):** Backed Vancouver's bid to host the Defence, Security and Resilience Bank HQ.

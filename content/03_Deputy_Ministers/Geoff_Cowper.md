@@ -14,6 +14,7 @@ tags:
   - external-appointee
 ---
 
+![[DM_Geoff_Cowper.jpg|200]]
 # Geoff Cowper, KC (Geoffrey Cowper)
 
 ## Current Role
@@ -56,3 +57,7 @@ tags:
 - **Official Directory Mirror:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] (`SHA-256: 33fe8362...`)
 - **Transition Index:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Transition OICs]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 15:** Deputy Attorney General overseeing implementation of new civil litigation / private property defence directive (`2026AG0073-001186`) and *Gitxaala* SCC appeal.

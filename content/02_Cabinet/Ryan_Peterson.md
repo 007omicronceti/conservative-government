@@ -58,3 +58,8 @@ tags:
 - **Senior Staff / Deputy:** Chief of Staff: Dion Alexander Lewis Weisner ([[05_Primary_Sources/OIC/OIC_0431_2026|OIC 431/2026]]); Parliamentary Secretaries: Tracy St. Claire (Rural Health) & Sharon Hartwell (Seniors) ([[05_Primary_Sources/OIC/OIC_0420_2026|OIC 420/2026]])
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 15:** Issued joint statement with Sahota & Rattee on BC Coroners Service overdose report.
+- **Dec 2:** Confirmed planned year-end visit to 100 Mile District General Hospital with Premier Doerkson after 41 ER closures in 2026. [[research/bc_conservative_gov/04_Health_Mandate_and_100_Mile_Hospital_Tracker|100 Mile ER Tracker]]

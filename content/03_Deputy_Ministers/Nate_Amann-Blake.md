@@ -18,6 +18,7 @@ tags:
   - energy
 ---
 
+![[DM_Nate_Amann-Blake.jpg|200]]
 # Nate Amann-Blake (Nathaniel Amann-Blake)
 
 ## Current Role

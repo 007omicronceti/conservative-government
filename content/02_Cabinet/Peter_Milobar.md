@@ -153,3 +153,8 @@ Filed with the Clerk of the Legislative Assembly this 26th day of May, 2026.
 - **Senior Staff / Deputy:** Deputy Minister & Secretary to Treasury Board: [[03_Deputy_Ministers/Heather_Wood]] ([[05_Primary_Sources/OIC/OIC_0429_2026|OIC 429/2026]])
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 8:** Issued ministerial statement updating student-loan disbursement.
+- **Nov 30 - Dec 15:** Overseeing Independent Fiscal Review Panel (chaired by Gary Collins) ahead of the **April 21, 2027 budget**; comms director Cosmin Dzsurdzsa dismissed Dec 14.

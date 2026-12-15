@@ -8,6 +8,7 @@ effective_date: 2026-11-20
 tags: [deputy-minister, finance, budget, treasury-board]
 ---
 
+![[DM_Heather_Wood.jpg|200]]
 # Heather Wood — Deputy Minister, Ministry of Finance
 
 **Heather Wood** serves as **Deputy Minister, Ministry of Finance**, working directly under Finance Minister [[02_Cabinet/Peter_Milobar]] following the November 20, 2026 cabinet transition.

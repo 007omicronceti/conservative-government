@@ -5,6 +5,7 @@ date: 2026-11-20
 tags: [deputy-minister, forests, tolko, lobbying-orl, cariboo-relevance]
 ---
 
+![[DM_Janis_Simpkins.jpg|200]]
 # Janis Simpkins
 * **Current Role (Nov 2026):** Deputy Minister, [[01_Ministries/11_Forests|Ministry of Forests]]
 * **Prior Role:** VP, Indigenous & Government Relations and Sustainability, **Tolko Industries Ltd.**
@@ -38,3 +39,7 @@ Registered in-house lobbyist for **Tolko Industries Ltd.** (Reg `#10607-3295`), 
 - **Official Directory Mirror:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] (`SHA-256: 33fe8362...`)
 - **Transition Index:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Transition OICs]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 2026:** Leading Ministry of Forests operational shift toward 45M m3/yr AAC floor; flagged in [[research/bc_conservative_gov/08_Elections_BC_and_Lobbyists_Registry_Audit_Trail|Lobbyists Audit]] (former Tolko VP).

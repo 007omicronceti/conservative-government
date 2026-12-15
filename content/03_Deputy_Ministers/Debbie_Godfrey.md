@@ -8,6 +8,7 @@ effective_date: 2026-11-20
 tags: [deputy-minister, finance, public-service-agency, hr]
 ---
 
+![[DM_Debbie_Godfrey.jpg|200]]
 # Deb (Debbie) Godfrey — Head of the BC Public Service Agency
 
 **Deb Godfrey** serves as **Deputy Minister and Head of the BC Public Service Agency** within the [[01_Ministries/10_Finance]], retained on the Deputy Ministers' Council as of November 20, 2026.

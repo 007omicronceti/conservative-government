@@ -10,6 +10,7 @@ tags:
   - natural-resources
 ---
 
+![[DM_Kevin_Jardine.jpg|200]]
 # Kevin Jardine — Deputy Minister
 
 **Kevin Jardine** is a senior British Columbia Deputy Minister retained on the Deputy Ministers' Council as of November 20, 2026.

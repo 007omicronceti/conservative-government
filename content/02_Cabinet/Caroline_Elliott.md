@@ -55,3 +55,9 @@ tags:
 - **Senior Staff / Deputy:** Chief of Staff: Aisha Felice Estey ([[05_Primary_Sources/OIC/OIC_0431_2026|OIC 431/2026]]); Deputy AG: [[03_Deputy_Ministers/Geoff_Cowper]] ([[05_Primary_Sources/OIC/OIC_0427_2026|OIC 427/2026]])
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 15 (`2026AG0073-001186`):** Issued new civil litigation directive empowering Crown lawyers to defend private property rights in court.
+- **Dec 11 (`2026AG0072-001178`):** Appointed Edward Takayanagi Interim Chair of the BC Human Rights Tribunal during formal review.
+- **Dec 2:** Advancing *Gitxaala* Supreme Court appeal and DRIPA repeal alongside Minister Scott McInnis.

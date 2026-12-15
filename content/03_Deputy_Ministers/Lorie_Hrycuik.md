@@ -16,6 +16,7 @@ tags:
   - lateral-move
 ---
 
+![[DM_Lorie_Hrycuik.jpg|200]]
 # Lorie Hrycuik
 
 ## Current Role

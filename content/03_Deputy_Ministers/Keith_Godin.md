@@ -10,6 +10,7 @@ tags:
   - public-service
 ---
 
+![[DM_Keith_Godin.jpg|200]]
 # Keith M. Godin — Deputy Minister
 
 **Keith M. Godin** is a senior British Columbia public servant listed on the Deputy Ministers' Council as of November 20, 2026.

@@ -12,6 +12,7 @@ tags:
   - lateral-move
 ---
 
+![[DM_Kaye_Krishna.jpg|200]]
 # Kaye Krishna (Kathryn Krishna)
 
 ## Current Role

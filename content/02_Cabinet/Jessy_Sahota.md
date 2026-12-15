@@ -54,3 +54,8 @@ tags:
 - **Senior Staff / Deputy:** Chief of Staff: Kathryn Elizabeth Marland ([[05_Primary_Sources/OIC/OIC_0431_2026|OIC 431/2026]]); PS: Rosalyn Bird & Bryan Tepper ([[05_Primary_Sources/OIC/OIC_0420_2026|OIC 420/2026]])
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 15:** Joint statement on BC Coroners Service overdose report.
+- **Dec 14:** Expanded HealthIM mental-health screening tool to additional Lower Mainland RCMP detachments.

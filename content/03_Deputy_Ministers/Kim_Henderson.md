@@ -13,6 +13,7 @@ tags:
   - transition-team
 ---
 
+![[DM_Kim_Henderson.jpg|200]]
 # Kim Henderson
 
 ## Current Role
@@ -60,3 +61,7 @@ tags:
 - **Official Directory Mirror:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] (`SHA-256: 33fe8362...`)
 - **Transition Index:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Transition OICs]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 1-8:** Issued phased Jan 2027 Return-to-Office directive across BC Public Service & Crown corporations; leaked Infrastructure briefing note (Dec 8) estimated RTO space costs at $20M+/yr.

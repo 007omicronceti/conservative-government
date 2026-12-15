@@ -12,6 +12,7 @@ tags:
   - permitting
 ---
 
+![[DM_Lori_Halls.jpg|200]]
 # Lori Halls — Deputy Minister & Chief Executive Assessment Officer, Ministry of Environment
 
 **Lori Halls** is a veteran British Columbia public servant appointed on November 20, 2026, as **Deputy Minister and Chief Executive Assessment Officer** for the [[01_Ministries/09_Environment]].

@@ -17,6 +17,7 @@ tags:
   - cleanbc
 ---
 
+![[DM_Bobbi_Plecas.jpg|200]]
 # Bobbi Plecas
 
 ## Current Role
