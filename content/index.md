@@ -5,16 +5,14 @@ date: 2026-12-15
 
 # B.C. Conservative Government & Cariboo-Chilcotin Portal
 
-An independent, primary-source public archive tracking **Premier Lorne Doerkson's** B.C. Conservative government (sworn in Nov 20, 2026), all **24 Ministerial Mandate Letters**, OICs, PDS disclosures, lobbying records, and direct impacts across the **Cariboo-Chilcotin**.
+Independent primary-source archive tracking **Premier Lorne Doerkson's** B.C. Conservative government (sworn in Nov 20, 2026), all **24 Ministerial Mandate Letters**, OICs, PDS disclosures, lobbying records, and **Cariboo-Chilcotin** impacts.
 
 > [!info] Archive Snapshot (Updated December 15, 2026)
-> **27 Primary BC Government PDFs Archived** • **25 Cabinet Profiles with Portraits** • **12 December 2026 Research Dossiers**
-
----
+> **27 Primary BC Government PDFs** • **25 Cabinet Profiles with Portraits** • **12 Research Dossiers**
 
 ## Major Changes Since Taking Office (Nov 20 – Dec 15, 2026)
 
-- **Nov 20 — Cabinet Sworn In & Board Centralization:** 25-member Cabinet and 12 Parliamentary Secretaries sworn in; CABRO public-board sign-off (~900–1,000/yr) moved directly into the Premier's Office.  
+- **Nov 20 — Cabinet Sworn In & Board Centralization:** 25-member Cabinet and 12 Parliamentary Secretaries sworn in; CABRO public-board sign-off (~900–1,000/yr) moved to the Premier's Office.  
   *Sources:* [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Swearing-In Release]] • [[research/bc_conservative_gov/02_Doerkson_Cabinet_Appointments_and_Changes_Dec2026|Cabinet & Changes Log]]
 
 - **Nov 24 — All 24 Mandate Letters & Return-to-Office Directive:** Sets 45M m³/yr AAC forestry floor, 120-day permitting act, $32,000 tax-free threshold (2027), $50M rural ER fund, municipal OCP restoration, and phased public-service return to office.  
