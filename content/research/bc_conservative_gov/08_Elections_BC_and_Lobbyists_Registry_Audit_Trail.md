@@ -33,3 +33,10 @@ tags:
 - [ ] Download Cariboo-Chilcotin provincial donor CSV from Elections BC Financial Reports portal (`contributions.electionsbc.gov.bc.ca`) after Jan 22, 2027.
 - [ ] Download 100 Mile House & CRD Area G/H/L municipal donor filings after Jan 15, 2027.
 - [ ] Run monthly export of BC Lobbyists Registry (`lobbyistsregistrar.bc.ca`) targeting Office of the Premier, Forests, Housing/Local Gov, and Energy/Mines.
+
+## 5. Additional Verified BC Lobbyists Registry Filings (Oct - Nov 2026 Pull)
+- **Canadian Federation of Independent Business (CFIB):** Activity `#744-54868` (posted Nov 5, 2026) & `#6457-54494` (posted Nov 16, 2026) lobbying Lorne Doerkson (Premier-designate / MLA Cariboo-Chilcotin) on internal trade and small-business policy.
+- **Canadians for Clean Prosperity:** Activity `#6128-54893` (posted Nov 6, 2026) lobbying Peter Milobar, Larry Neufeld, Kiel Giddens, and Gavin Dew.
+- **Coalition of Child Care Advocates of B.C.:** Activity `#3686-54920` (posted Nov 12, 2026) lobbying Lorne Doerkson (Premier-designate).
+- **BC General Employees' Union (BCGEU):** Logged October 2026 activity targeting Lorne Doerkson (Office of the Premier / Premier-designate).
+- **Woodfibre Management Ltd. & BC Recreation and Parks Association:** Logged October 2026 activity targeting Lorne Doerkson on Indigenous relations/reconciliation and recreation files.

@@ -56,3 +56,5 @@ Formed on **November 20, 2026** following the October 24 snap election (63-seat 
 - [[research/bc_conservative_gov/08_Elections_BC_and_Lobbyists_Registry_Audit_Trail|08. Elections BC & BC Lobbyists Registry Audit Trail (Dec 2026 - Jan 2027)]]
 - [[research/bc_conservative_gov/09_Fiscal_Energy_Mines_and_Water_Mandates|09. Finance (Milobar), Energy/Mines (Neufeld) & Water/Land (Wilson) Mandate Letters]]
 - [[research/bc_conservative_gov/10_Official_Primary_PDFs_Index|10. Official Primary BC Government PDFs Index (All 10 Archived PDFs)]]
+- [[research/bc_conservative_gov/11_Lorne_Doerkson_Verbatim_Statements_and_Videos|11. Premier Lorne Doerkson: Master Verbatim Statements, Official Releases & Video Ledger]]
+- [[research/bc_conservative_gov/12_Sector_by_Sector_BC_and_Cariboo_Impact_Guide|12. Sector-by-Sector Public Guide: Provincial Policy vs. Cariboo-Chilcotin Impact]]
