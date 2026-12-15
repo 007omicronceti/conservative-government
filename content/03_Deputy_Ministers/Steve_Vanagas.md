@@ -35,3 +35,7 @@ GCPE is the central communications and media-relations arm of the B.C. governmen
 - **Official Directory Mirror:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] (`SHA-256: 33fe8362...`)
 - **Transition Index:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Transition OICs]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 10–14:** As Deputy Minister of Government Communications and Public Engagement (Ministry of Finance), publicly rejected staffer Cosmin Dzsurdzsa's past comments comparing Dr. Bonnie Henry to Josef Mengele as 'deeply hurtful' and stated all public employees are 'held to the highest standard of conduct' prior to Dzsurdzsa's Dec 14 firing by Premier Doerkson.

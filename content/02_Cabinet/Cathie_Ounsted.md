@@ -49,3 +49,8 @@ tags:
 - **Senior Staff / Deputy:** Chief of Staff: Jack Santiago Alarie ([[05_Primary_Sources/OIC/OIC_0431_2026|OIC 431/2026]]); PS: Megan Knight & Mandeep Dhaliwal ([[05_Primary_Sources/OIC/OIC_0420_2026|OIC 420/2026]])
 - **Official Directory & Releases:** [[05_Primary_Sources/Ministries/Ministries_and_Deputy_Ministers_2026|Ministries2026.pdf]] | [[05_Primary_Sources/News_Releases/2026PREM0069-001142|Nov 20 Cabinet Release]] | [[05_Primary_Sources/News_Releases/2026PREM0072-001146|Nov 24 Mandate Letters Release]]
 <!-- OIC_PROVENANCE_END -->
+
+
+## December 2026 Updates & Statements
+- **Dec 9:** Met with UBCM President Sarrah Storey to discuss restoring local municipal decision-making on housing, OCPs, and property-tax certainty following UBCM's Nov 25 *Fresh Start* policy paper.
+- **Deep Dive:** [[research/bc_conservative_gov/06_Housing_LocalGov_and_AG_Mandates|Housing & Local Gov Mandate Dossier]]

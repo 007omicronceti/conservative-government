@@ -43,3 +43,4 @@ Independent primary-source archive tracking **Premier Lorne Doerkson's** B.C. Co
 - **Primary Sources & Audits:** [[04_Dossiers/OIC/OIC_2026_Index|2026 OIC Index]] • [[research/bc_conservative_gov/08_Elections_BC_and_Lobbyists_Registry_Audit_Trail|Elections BC & Lobbyists Audit]]
 
 - **Visual & Primary Archives:** [[02_Cabinet/Cabinet_Gallery_2026|25-Minister Visual Cabinet Gallery]] • [[05_Primary_Sources/News_Releases/News_Releases_Index|Official BC Gov News Releases (10 Archived)]]
+- **Deputy Ministers Council:** [[03_Deputy_Ministers/Deputy_Ministers_Gallery_2026|24-Member Deputy Ministers Visual Gallery]]
