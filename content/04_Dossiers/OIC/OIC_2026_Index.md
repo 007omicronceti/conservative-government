@@ -1,65 +1,83 @@
 ---
-title: "2026 Orders in Council (OIC) — BC Laws Index & Transition Filings"
-date: 2026-11-25
-tags: [oic, orders-in-council, primary-source, cabinet-2026, bclaws]
+title: "2026 Orders in Council Master Index"
+date: 2026-12-15
 ---
 
-# 2026 Orders in Council (OIC) — BC Laws Index
+# 2026 Orders in Council Archive (76 OICs)
 
-- **Primary Repository:** [BC Laws 2026 OICs](https://www.bclaws.gov.bc.ca/civix/content/oic/oic_cur/2026/) (synced 2026-11-25 17:17 UTC)
-- **Total 2026 OICs Mirrored & Extracted:** 49 (`0390_2026` – `0438_2026`)
-- **Detailed Transition Analysis:** [[04_Dossiers/OIC/November_2026_Transition_OICs|November 19–24, 2026 Cabinet Transition OICs (0418–0438)]]
-
-## Complete Mirrored 2026 OIC Registry (`0390_2026` – `0438_2026`)
-
-| OIC ID | Approved Date | Operative Effect / Summary | BC Laws |
-| :--- | :--- | :--- | :--- |
-| [[05_Primary_Sources/OIC/OIC_0438_2026\|0438_2026]] | November 24, 2026 | Appoints 5 Ministerial Assistants (Transportation/Infrastructure, Post-Secondary/Labour, Forests, Environment, Education & Child Care) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0438_2026) |
-| [[05_Primary_Sources/OIC/OIC_0437_2026\|0437_2026]] | November 24, 2026 | Rescinds David Hume's Acting ADM GCPE appointment (OIC 428/2026) and appoints him ADM, Public Safety & Solicitor General | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0437_2026) |
-| [[05_Primary_Sources/OIC/OIC_0436_2026\|0436_2026]] | November 24, 2026 | Transfers ADM Joanna White from Post-Secondary Education & Future Skills to Ministry of Economic Development and Tourism | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0436_2026) |
-| [[05_Primary_Sources/OIC/OIC_0435_2026\|0435_2026]] | November 21, 2026 | Rescinds outgoing Premier's Office Executive Coordinators (Jenelyn Hontiveros, Molly Wilkins) effective Nov 21, 2026 | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0435_2026) |
-| [[05_Primary_Sources/OIC/OIC_0434_2026\|0434_2026]] | November 20, 2026 | Appoints Calvin Isher Singh Sandhu as Administrative Assistant, Office of the Premier | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0434_2026) |
-| [[05_Primary_Sources/OIC/OIC_0433_2026\|0433_2026]] | November 20, 2026 | Appoints senior Office of the Premier staff (Shane Mills, Angela Isidorou, Marie Rogers, Mark Emes, Francesca Guetchev, Skyler McIndoe, etc.) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0433_2026) |
-| [[05_Primary_Sources/OIC/OIC_0432_2026\|0432_2026]] | November 20, 2026 | Appoints GCPE Directors of Community & Media Relations and Events Manager | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0432_2026) |
-| [[05_Primary_Sources/OIC/OIC_0431_2026\|0431_2026]] | November 20, 2026 | Appoints Ministerial Chiefs of Staff (AG, MCFD, CITZ, EMPR, Forests, Health, LGHSC, PSSG, SDPR) & Ministerial Assistants | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0431_2026) |
-| [[05_Primary_Sources/OIC/OIC_0430_2026\|0430_2026]] | November 20, 2026 | Appoints Dimitrios Pantazopoulos as Chief of Staff (DM status) & Alejandra Dolores Francis as Deputy Chief of Staff, Office of the Premier | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0430_2026) |
-| [[05_Primary_Sources/OIC/OIC_0429_2026\|0429_2026]] | November 20, 2026 | Rescinds Douglas Scott & Jonathan Dube; appoints Finance DM Heather Wood as Secretary to Treasury Board | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0429_2026) |
-| [[05_Primary_Sources/OIC/OIC_0428_2026\|0428_2026]] | November 20, 2026 | Rescinds 17+ outgoing Assistant Deputy Ministers (incl. Declaration Act Secretariat) & appoints incoming ADMs | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0428_2026) |
-| [[05_Primary_Sources/OIC/OIC_0427_2026\|0427_2026]] | November 20, 2026 | Appoints incoming Deputy Ministers & Associate Deputy Ministers across all 19 ministries & Office of the Premier | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0427_2026) |
-| [[05_Primary_Sources/OIC/OIC_0426_2026\|0426_2026]] | November 20, 2026 | Rescinds outgoing Deputy Ministers & Associate Deputy Ministers (including Shannon Salter) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0426_2026) |
-| [[05_Primary_Sources/OIC/OIC_0425_2026\|0425_2026]] | November 20, 2026 | Amends Committees of the Executive Council Regulation (B.C. Reg. 267/2022) — creates 7 new Cabinet Committees & Working Groups | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0425_2026) |
-| [[05_Primary_Sources/OIC/OIC_0424_2026\|0424_2026]] | November 20, 2026 | Reconstitutes Treasury Board with Hon. Kiel Giddens as Vice Chair (13 members) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0424_2026) |
-| [[05_Primary_Sources/OIC/OIC_0423_2026\|0423_2026]] | November 20, 2026 | Reconstitutes Environment and Land Use Committee (ELUC) chaired by Hon. Donegal Wilson (10 members) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0423_2026) |
-| [[05_Primary_Sources/OIC/OIC_0422_2026\|0422_2026]] | November 20, 2026 | Appoints 1st and 2nd Acting Ministers for all 19 portfolios (absence & Conflict of Interest backup chain) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0422_2026) |
-| [[05_Primary_Sources/OIC/OIC_0421_2026\|0421_2026]] | November 20, 2026 | Transfers ministerial powers, duties, functions, and statutory enactment administration across reorganized ministries | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0421_2026) |
-| [[05_Primary_Sources/OIC/OIC_0420_2026\|0420_2026]] | November 20, 2026 | Designates 19 Portfolio Ministers, 6 Ministers of State without portfolio, and 12 Parliamentary Secretaries (Constitution Act ss. 9(2), 12) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0420_2026) |
-| [[05_Primary_Sources/OIC/OIC_0419_2026\|0419_2026]] | November 19, 2026 | Rescinds outgoing Government Communications & Public Engagement (GCPE) political staff appointments | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0419_2026) |
-| [[05_Primary_Sources/OIC/OIC_0418_2026\|0418_2026]] | November 19, 2026 | Rescinds outgoing Premier's Office & Ministerial political staff appointments (Public Service Act s. 15) | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0418_2026) |
-| [[05_Primary_Sources/OIC/OIC_0417_2026\|0417_2026]] | October 26, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 417 , Approved and Ordered October 26, 2026 _____________________________________ | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0417_2026) |
-| [[05_Primary_Sources/OIC/OIC_0416_2026\|0416_2026]] | October 13, 2026 | the Prescribed Classes of Property Regulation, B.C. Reg. 438/81, is amended as set out in the attached Appendix. | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0416_2026) |
-| [[05_Primary_Sources/OIC/OIC_0415_2026\|0415_2026]] | October 5, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 415 , Approved and Ordered October 5, 2026 Lieutenant Governor Executive Council  | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0415_2026) |
-| [[05_Primary_Sources/OIC/OIC_0414_2026\|0414_2026]] | October 5, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 414 , Approved and Ordered October 5, 2026 Lieutenant Governor Executive Council  | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0414_2026) |
-| [[05_Primary_Sources/OIC/OIC_0413_2026\|0413_2026]] | October 5, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 413 , Approved and Ordered October 5, 2026 Lieutenant Governor Executive Council  | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0413_2026) |
-| [[05_Primary_Sources/OIC/OIC_0412_2026\|0412_2026]] | October 2, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 412 , Approved and Ordered October 2, 2026 Lieutenant Governor Executive Council  | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0412_2026) |
-| [[05_Primary_Sources/OIC/OIC_0411_2026\|0411_2026]] | October 1, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 411 , Approved and Ordered October 1, 2026 Lieutenant Governor Executive Council  | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0411_2026) |
-| [[05_Primary_Sources/OIC/OIC_0410_2026\|0410_2026]] | September 22, 2026 | a general election be held in all electoral districts for the election of members to serve in the Legislative Assembly and, in relation to this order, that (a) the chief elect... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0410_2026) |
-| [[05_Primary_Sources/OIC/OIC_0409_2026\|0409_2026]] | September 21, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 409 , Approved and Ordered September 21, 2026 Lieutenant Governor Executive Counc | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0409_2026) |
-| [[05_Primary_Sources/OIC/OIC_0408_2026\|0408_2026]] | September 21, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 408 , Approved and Ordered September 21, 2026 Lieutenant Governor Executive Counc | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0408_2026) |
-| [[05_Primary_Sources/OIC/OIC_0407_2026\|0407_2026]] | September 21, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 407 , Approved and Ordered September 21, 2026 Lieutenant Governor Executive Counc | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0407_2026) |
-| [[05_Primary_Sources/OIC/OIC_0406_2026\|0406_2026]] | September 21, 2026 | (a) B.C. Reg. 134/2023 is amended in paragraph (b) by striking out “September 30, 2026” and substituting “September 30, 2028”, and (b) B.C. Reg. 34/2024 is amended in paragrap... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0406_2026) |
-| [[05_Primary_Sources/OIC/OIC_0405_2026\|0405_2026]] | September 21, 2026 | the attached Kitselas Interim Protection Area Order is made. Minister of Water, Land and Resource Stewardship | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0405_2026) |
-| [[05_Primary_Sources/OIC/OIC_0404_2026\|0404_2026]] | September 21, 2026 | the attached Kitsumkalum Interim Protection Area Order is made. Minister of Water, Land and Resource Stewardship | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0404_2026) |
-| [[05_Primary_Sources/OIC/OIC_0403_2026\|0403_2026]] | September 21, 2026 | Mary Sue Maloughney and Catherine Anne Roome are appointed to the board of the University of Victoria for terms ending July 31, 2028. Minister of Post-Secondary Education and ... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0403_2026) |
-| [[05_Primary_Sources/OIC/OIC_0402_2026\|0402_2026]] | September 21, 2026 | (a) the appointment of Ashley Bodnar as an Acting Assistant Deputy Minister, Ministry of Children and Family Development, made by Order in Council 364/2026, is rescinded, and ... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0402_2026) |
-| [[05_Primary_Sources/OIC/OIC_0401_2026\|0401_2026]] | September 21, 2026 | (a) the appointment of Denise Devenny as an Acting Assistant Deputy Minister, Declaration Act Secretariat, Ministry of Indigenous Relations and Reconciliation, made by Order i... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0401_2026) |
-| [[05_Primary_Sources/OIC/OIC_0400_2026\|0400_2026]] | September 18, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 400 , Approved and Ordered September 18, 2026 Lieutenant Governor Executive Counc | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0400_2026) |
-| [[05_Primary_Sources/OIC/OIC_0399_2026\|0399_2026]] | September 16, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 399 , Approved and Ordered September 16, 2026 ___________________________________ | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0399_2026) |
-| [[05_Primary_Sources/OIC/OIC_0398_2026\|0398_2026]] | September 14, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 398 , Approved and Ordered September 14, 2026 Lieutenant Governor Executive Counc | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0398_2026) |
-| [[05_Primary_Sources/OIC/OIC_0397_2026\|0397_2026]] | September 10, 2026 | (a) paragraph (a) of B.C. Reg. 66/2026 is repealed, and (b) effective October 1, 2026, the Designation and Exemption Regulation, B.C. Reg. 168/90, is amended as set out in the... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0397_2026) |
-| [[05_Primary_Sources/OIC/OIC_0396_2026\|0396_2026]] | September 10, 2026 | the reserve established by Order in Council 2452/1957 is cancelled insofar as it relates to the lands located within that reserve that are described in the attached Schedule. ... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0396_2026) |
-| [[05_Primary_Sources/OIC/OIC_0395_2026\|0395_2026]] | September 10, 2026 | PROVINCE OF BRITISH COLUMBIA ORDER OF THE LIEUTENANT GOVERNOR IN COUNCIL Order in Council No. 395 , Approved and Ordered September 10, 2026 Executive Council Chambers, Victori | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0395_2026) |
-| [[05_Primary_Sources/OIC/OIC_0394_2026\|0394_2026]] | September 8, 2026 | the attached Safe Access to Schools Regulation is made. Minister of Education and Child Care | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0394_2026) |
-| [[05_Primary_Sources/OIC/OIC_0393_2026\|0393_2026]] | September 4, 2026 | Dr. Alexander Wong is designated as a medical health officer for the area that, under the Regional Health Boards Regulation, B.C. Reg. 293/2001, constitutes the region for the... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0393_2026) |
-| [[05_Primary_Sources/OIC/OIC_0392_2026\|0392_2026]] | September 4, 2026 | Dr. Tribesty Nguyen is designated as a medical health officer for the area that, under the Regional Health Boards Regulation, B.C. Reg. 293/2001, constitutes the region for th... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0392_2026) |
-| [[05_Primary_Sources/OIC/OIC_0391_2026\|0391_2026]] | September 2, 2026 | (a) Avtar Sundher is appointed as the acting chief executive officer of the Provincial Agricultural Land Commission, (b) as acting chief executive officer, Avtar Sundher is to... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0391_2026) |
-| [[05_Primary_Sources/OIC/OIC_0390_2026\|0390_2026]] | September 2, 2026 | (a) the appointment of Seina Murase Cho as a Public Affairs Officer, Government Communications and Public Engagement, Ministry of Finance, made by Order in Council 464/2024, i... | [Official](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0390_2026) |
+- [[05_Primary_Sources/OIC/OIC_0465_2026|OIC 0465 2026]]
+- [[05_Primary_Sources/OIC/OIC_0464_2026|OIC 0464 2026]]
+- [[05_Primary_Sources/OIC/OIC_0463_2026|OIC 0463 2026]]
+- [[05_Primary_Sources/OIC/OIC_0462_2026|OIC 0462 2026]]
+- [[05_Primary_Sources/OIC/OIC_0461_2026|OIC 0461 2026]]
+- [[05_Primary_Sources/OIC/OIC_0460_2026|OIC 0460 2026]]
+- [[05_Primary_Sources/OIC/OIC_0459_2026|OIC 0459 2026]]
+- [[05_Primary_Sources/OIC/OIC_0458_2026|OIC 0458 2026]]
+- [[05_Primary_Sources/OIC/OIC_0457_2026|OIC 0457 2026]]
+- [[05_Primary_Sources/OIC/OIC_0456_2026|OIC 0456 2026]]
+- [[05_Primary_Sources/OIC/OIC_0455_2026|OIC 0455 2026]]
+- [[05_Primary_Sources/OIC/OIC_0454_2026|OIC 0454 2026]]
+- [[05_Primary_Sources/OIC/OIC_0453_2026|OIC 0453 2026]]
+- [[05_Primary_Sources/OIC/OIC_0452_2026|OIC 0452 2026]]
+- [[05_Primary_Sources/OIC/OIC_0451_2026|OIC 0451 2026]]
+- [[05_Primary_Sources/OIC/OIC_0450_2026|OIC 0450 2026]]
+- [[05_Primary_Sources/OIC/OIC_0449_2026|OIC 0449 2026]]
+- [[05_Primary_Sources/OIC/OIC_0448_2026|OIC 0448 2026]]
+- [[05_Primary_Sources/OIC/OIC_0447_2026|OIC 0447 2026]]
+- [[05_Primary_Sources/OIC/OIC_0446_2026|OIC 0446 2026]]
+- [[05_Primary_Sources/OIC/OIC_0445_2026|OIC 0445 2026]]
+- [[05_Primary_Sources/OIC/OIC_0444_2026|OIC 0444 2026]]
+- [[05_Primary_Sources/OIC/OIC_0443_2026|OIC 0443 2026]]
+- [[05_Primary_Sources/OIC/OIC_0442_2026|OIC 0442 2026]]
+- [[05_Primary_Sources/OIC/OIC_0441_2026|OIC 0441 2026]]
+- [[05_Primary_Sources/OIC/OIC_0440_2026|OIC 0440 2026]]
+- [[05_Primary_Sources/OIC/OIC_0439_2026|OIC 0439 2026]]
+- [[05_Primary_Sources/OIC/OIC_0438_2026|OIC 0438 2026]]
+- [[05_Primary_Sources/OIC/OIC_0437_2026|OIC 0437 2026]]
+- [[05_Primary_Sources/OIC/OIC_0436_2026|OIC 0436 2026]]
+- [[05_Primary_Sources/OIC/OIC_0435_2026|OIC 0435 2026]]
+- [[05_Primary_Sources/OIC/OIC_0434_2026|OIC 0434 2026]]
+- [[05_Primary_Sources/OIC/OIC_0433_2026|OIC 0433 2026]]
+- [[05_Primary_Sources/OIC/OIC_0432_2026|OIC 0432 2026]]
+- [[05_Primary_Sources/OIC/OIC_0431_2026|OIC 0431 2026]]
+- [[05_Primary_Sources/OIC/OIC_0430_2026|OIC 0430 2026]]
+- [[05_Primary_Sources/OIC/OIC_0429_2026|OIC 0429 2026]]
+- [[05_Primary_Sources/OIC/OIC_0428_2026|OIC 0428 2026]]
+- [[05_Primary_Sources/OIC/OIC_0427_2026|OIC 0427 2026]]
+- [[05_Primary_Sources/OIC/OIC_0426_2026|OIC 0426 2026]]
+- [[05_Primary_Sources/OIC/OIC_0425_2026|OIC 0425 2026]]
+- [[05_Primary_Sources/OIC/OIC_0424_2026|OIC 0424 2026]]
+- [[05_Primary_Sources/OIC/OIC_0423_2026|OIC 0423 2026]]
+- [[05_Primary_Sources/OIC/OIC_0422_2026|OIC 0422 2026]]
+- [[05_Primary_Sources/OIC/OIC_0421_2026|OIC 0421 2026]]
+- [[05_Primary_Sources/OIC/OIC_0420_2026|OIC 0420 2026]]
+- [[05_Primary_Sources/OIC/OIC_0419_2026|OIC 0419 2026]]
+- [[05_Primary_Sources/OIC/OIC_0418_2026|OIC 0418 2026]]
+- [[05_Primary_Sources/OIC/OIC_0417_2026|OIC 0417 2026]]
+- [[05_Primary_Sources/OIC/OIC_0416_2026|OIC 0416 2026]]
+- [[05_Primary_Sources/OIC/OIC_0415_2026|OIC 0415 2026]]
+- [[05_Primary_Sources/OIC/OIC_0414_2026|OIC 0414 2026]]
+- [[05_Primary_Sources/OIC/OIC_0413_2026|OIC 0413 2026]]
+- [[05_Primary_Sources/OIC/OIC_0412_2026|OIC 0412 2026]]
+- [[05_Primary_Sources/OIC/OIC_0411_2026|OIC 0411 2026]]
+- [[05_Primary_Sources/OIC/OIC_0410_2026|OIC 0410 2026]]
+- [[05_Primary_Sources/OIC/OIC_0409_2026|OIC 0409 2026]]
+- [[05_Primary_Sources/OIC/OIC_0408_2026|OIC 0408 2026]]
+- [[05_Primary_Sources/OIC/OIC_0407_2026|OIC 0407 2026]]
+- [[05_Primary_Sources/OIC/OIC_0406_2026|OIC 0406 2026]]
+- [[05_Primary_Sources/OIC/OIC_0405_2026|OIC 0405 2026]]
+- [[05_Primary_Sources/OIC/OIC_0404_2026|OIC 0404 2026]]
+- [[05_Primary_Sources/OIC/OIC_0403_2026|OIC 0403 2026]]
+- [[05_Primary_Sources/OIC/OIC_0402_2026|OIC 0402 2026]]
+- [[05_Primary_Sources/OIC/OIC_0401_2026|OIC 0401 2026]]
+- [[05_Primary_Sources/OIC/OIC_0400_2026|OIC 0400 2026]]
+- [[05_Primary_Sources/OIC/OIC_0399_2026|OIC 0399 2026]]
+- [[05_Primary_Sources/OIC/OIC_0398_2026|OIC 0398 2026]]
+- [[05_Primary_Sources/OIC/OIC_0397_2026|OIC 0397 2026]]
+- [[05_Primary_Sources/OIC/OIC_0396_2026|OIC 0396 2026]]
+- [[05_Primary_Sources/OIC/OIC_0395_2026|OIC 0395 2026]]
+- [[05_Primary_Sources/OIC/OIC_0394_2026|OIC 0394 2026]]
+- [[05_Primary_Sources/OIC/OIC_0393_2026|OIC 0393 2026]]
+- [[05_Primary_Sources/OIC/OIC_0392_2026|OIC 0392 2026]]
+- [[05_Primary_Sources/OIC/OIC_0391_2026|OIC 0391 2026]]
+- [[05_Primary_Sources/OIC/OIC_0390_2026|OIC 0390 2026]]
